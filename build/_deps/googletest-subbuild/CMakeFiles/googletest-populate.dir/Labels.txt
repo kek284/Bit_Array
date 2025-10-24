@@ -1,0 +1,14 @@
+# Target labels
+ googletest-populate
+# Source files and their labels
+/home/kozub/codic2dot0/all tasks/h/Lab_1_arr/build/_deps/googletest-subbuild/CMakeFiles/googletest-populate
+/home/kozub/codic2dot0/all tasks/h/Lab_1_arr/build/_deps/googletest-subbuild/CMakeFiles/googletest-populate.rule
+/home/kozub/codic2dot0/all tasks/h/Lab_1_arr/build/_deps/googletest-subbuild/CMakeFiles/googletest-populate-complete.rule
+/home/kozub/codic2dot0/all tasks/h/Lab_1_arr/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-build.rule
+/home/kozub/codic2dot0/all tasks/h/Lab_1_arr/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-configure.rule
+/home/kozub/codic2dot0/all tasks/h/Lab_1_arr/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-download.rule
+/home/kozub/codic2dot0/all tasks/h/Lab_1_arr/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-install.rule
+/home/kozub/codic2dot0/all tasks/h/Lab_1_arr/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-mkdir.rule
+/home/kozub/codic2dot0/all tasks/h/Lab_1_arr/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-patch.rule
+/home/kozub/codic2dot0/all tasks/h/Lab_1_arr/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-test.rule
+/home/kozub/codic2dot0/all tasks/h/Lab_1_arr/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-update.rule

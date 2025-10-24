@@ -1,0 +1,5 @@
+if(EXISTS "/home/kozub/codic2dot0/all tasks/h/Lab_1_arr/build/tests/test_bitarray[1]_tests.cmake")
+  include("/home/kozub/codic2dot0/all tasks/h/Lab_1_arr/build/tests/test_bitarray[1]_tests.cmake")
+else()
+  add_test(test_bitarray_NOT_BUILT test_bitarray_NOT_BUILT)
+endif()

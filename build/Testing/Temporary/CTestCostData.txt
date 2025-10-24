@@ -1,0 +1,16 @@
+ConstructorTests.DefaultConstructor 3 0.00162529
+ConstructorTests.ValueConstructorSmall 3 0.00148366
+ConstructorTests.ValueConstructorMultiLongAndCopy 3 0.00161396
+AccessorsTests.GetSetOutOfRange 3 0.0013305
+AssignmentAndSwapTests.SwapAndAssign 3 0.00136077
+ResizeTests.ResizeNoOpAndGrowFill 1 0.00331611
+ResizeTests.ResizeShrinkMasking 3 0.00118486
+ClearPushBackTests.ClearAndPushBack 3 0.001154
+BitwiseOpsTests.AndOrXorAndExceptions 3 0.00093069
+ShiftTests.LeftAndRightShiftBehaviors 3 0.000558717
+SetResetAnyNoneComplementCountTests.MiscFeatures 3 0.000764892
+CountEdgeCases.CountAcrossMultipleLongs 3 0.000969448
+EqualityTests.EqNeqAndSizes 3 0.000601809
+IndexSizeEmptyTests.IndexSizeEmpty 3 0.000562287
+ToStringKnownPattern.ToStringCheck 3 0.00103956
+---

@@ -1,0 +1,393 @@
+Start testing: Oct 25 02:45 +07
+----------------------------------------------------------
+1/15 Testing: ConstructorTests.DefaultConstructor
+1/15 Test: ConstructorTests.DefaultConstructor
+Command: "/home/kozub/codic2dot0/all tasks/h/Lab_1_arr/build/tests/test_bitarray" "--gtest_filter=ConstructorTests.DefaultConstructor" "--gtest_also_run_disabled_tests"
+Directory: /home/kozub/codic2dot0/all tasks/h/Lab_1_arr/build/tests
+"ConstructorTests.DefaultConstructor" start time: Oct 25 02:45 +07
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ConstructorTests.DefaultConstructor
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ConstructorTests
+[ RUN      ] ConstructorTests.DefaultConstructor
+[       OK ] ConstructorTests.DefaultConstructor (0 ms)
+[----------] 1 test from ConstructorTests (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ConstructorTests.DefaultConstructor" end time: Oct 25 02:45 +07
+"ConstructorTests.DefaultConstructor" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/15 Testing: ConstructorTests.ValueConstructorSmall
+2/15 Test: ConstructorTests.ValueConstructorSmall
+Command: "/home/kozub/codic2dot0/all tasks/h/Lab_1_arr/build/tests/test_bitarray" "--gtest_filter=ConstructorTests.ValueConstructorSmall" "--gtest_also_run_disabled_tests"
+Directory: /home/kozub/codic2dot0/all tasks/h/Lab_1_arr/build/tests
+"ConstructorTests.ValueConstructorSmall" start time: Oct 25 02:45 +07
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ConstructorTests.ValueConstructorSmall
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ConstructorTests
+[ RUN      ] ConstructorTests.ValueConstructorSmall
+[       OK ] ConstructorTests.ValueConstructorSmall (0 ms)
+[----------] 1 test from ConstructorTests (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ConstructorTests.ValueConstructorSmall" end time: Oct 25 02:45 +07
+"ConstructorTests.ValueConstructorSmall" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/15 Testing: ConstructorTests.ValueConstructorMultiLongAndCopy
+3/15 Test: ConstructorTests.ValueConstructorMultiLongAndCopy
+Command: "/home/kozub/codic2dot0/all tasks/h/Lab_1_arr/build/tests/test_bitarray" "--gtest_filter=ConstructorTests.ValueConstructorMultiLongAndCopy" "--gtest_also_run_disabled_tests"
+Directory: /home/kozub/codic2dot0/all tasks/h/Lab_1_arr/build/tests
+"ConstructorTests.ValueConstructorMultiLongAndCopy" start time: Oct 25 02:45 +07
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ConstructorTests.ValueConstructorMultiLongAndCopy
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ConstructorTests
+[ RUN      ] ConstructorTests.ValueConstructorMultiLongAndCopy
+[       OK ] ConstructorTests.ValueConstructorMultiLongAndCopy (0 ms)
+[----------] 1 test from ConstructorTests (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ConstructorTests.ValueConstructorMultiLongAndCopy" end time: Oct 25 02:45 +07
+"ConstructorTests.ValueConstructorMultiLongAndCopy" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/15 Testing: AccessorsTests.GetSetOutOfRange
+4/15 Test: AccessorsTests.GetSetOutOfRange
+Command: "/home/kozub/codic2dot0/all tasks/h/Lab_1_arr/build/tests/test_bitarray" "--gtest_filter=AccessorsTests.GetSetOutOfRange" "--gtest_also_run_disabled_tests"
+Directory: /home/kozub/codic2dot0/all tasks/h/Lab_1_arr/build/tests
+"AccessorsTests.GetSetOutOfRange" start time: Oct 25 02:45 +07
+Output:
+----------------------------------------------------------
+Note: Google Test filter = AccessorsTests.GetSetOutOfRange
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AccessorsTests
+[ RUN      ] AccessorsTests.GetSetOutOfRange
+[       OK ] AccessorsTests.GetSetOutOfRange (0 ms)
+[----------] 1 test from AccessorsTests (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"AccessorsTests.GetSetOutOfRange" end time: Oct 25 02:45 +07
+"AccessorsTests.GetSetOutOfRange" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/15 Testing: AssignmentAndSwapTests.SwapAndAssign
+5/15 Test: AssignmentAndSwapTests.SwapAndAssign
+Command: "/home/kozub/codic2dot0/all tasks/h/Lab_1_arr/build/tests/test_bitarray" "--gtest_filter=AssignmentAndSwapTests.SwapAndAssign" "--gtest_also_run_disabled_tests"
+Directory: /home/kozub/codic2dot0/all tasks/h/Lab_1_arr/build/tests
+"AssignmentAndSwapTests.SwapAndAssign" start time: Oct 25 02:45 +07
+Output:
+----------------------------------------------------------
+Note: Google Test filter = AssignmentAndSwapTests.SwapAndAssign
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AssignmentAndSwapTests
+[ RUN      ] AssignmentAndSwapTests.SwapAndAssign
+[       OK ] AssignmentAndSwapTests.SwapAndAssign (0 ms)
+[----------] 1 test from AssignmentAndSwapTests (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"AssignmentAndSwapTests.SwapAndAssign" end time: Oct 25 02:45 +07
+"AssignmentAndSwapTests.SwapAndAssign" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/15 Testing: ResizeTests.ResizeNoOpAndGrowFill
+6/15 Test: ResizeTests.ResizeNoOpAndGrowFill
+Command: "/home/kozub/codic2dot0/all tasks/h/Lab_1_arr/build/tests/test_bitarray" "--gtest_filter=ResizeTests.ResizeNoOpAndGrowFill" "--gtest_also_run_disabled_tests"
+Directory: /home/kozub/codic2dot0/all tasks/h/Lab_1_arr/build/tests
+"ResizeTests.ResizeNoOpAndGrowFill" start time: Oct 25 02:45 +07
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ResizeTests.ResizeNoOpAndGrowFill
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ResizeTests
+[ RUN      ] ResizeTests.ResizeNoOpAndGrowFill
+[       OK ] ResizeTests.ResizeNoOpAndGrowFill (0 ms)
+[----------] 1 test from ResizeTests (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ResizeTests.ResizeNoOpAndGrowFill" end time: Oct 25 02:45 +07
+"ResizeTests.ResizeNoOpAndGrowFill" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/15 Testing: ResizeTests.ResizeShrinkMasking
+7/15 Test: ResizeTests.ResizeShrinkMasking
+Command: "/home/kozub/codic2dot0/all tasks/h/Lab_1_arr/build/tests/test_bitarray" "--gtest_filter=ResizeTests.ResizeShrinkMasking" "--gtest_also_run_disabled_tests"
+Directory: /home/kozub/codic2dot0/all tasks/h/Lab_1_arr/build/tests
+"ResizeTests.ResizeShrinkMasking" start time: Oct 25 02:45 +07
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ResizeTests.ResizeShrinkMasking
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ResizeTests
+[ RUN      ] ResizeTests.ResizeShrinkMasking
+[       OK ] ResizeTests.ResizeShrinkMasking (0 ms)
+[----------] 1 test from ResizeTests (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ResizeTests.ResizeShrinkMasking" end time: Oct 25 02:45 +07
+"ResizeTests.ResizeShrinkMasking" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/15 Testing: ClearPushBackTests.ClearAndPushBack
+8/15 Test: ClearPushBackTests.ClearAndPushBack
+Command: "/home/kozub/codic2dot0/all tasks/h/Lab_1_arr/build/tests/test_bitarray" "--gtest_filter=ClearPushBackTests.ClearAndPushBack" "--gtest_also_run_disabled_tests"
+Directory: /home/kozub/codic2dot0/all tasks/h/Lab_1_arr/build/tests
+"ClearPushBackTests.ClearAndPushBack" start time: Oct 25 02:45 +07
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ClearPushBackTests.ClearAndPushBack
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ClearPushBackTests
+[ RUN      ] ClearPushBackTests.ClearAndPushBack
+[       OK ] ClearPushBackTests.ClearAndPushBack (0 ms)
+[----------] 1 test from ClearPushBackTests (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ClearPushBackTests.ClearAndPushBack" end time: Oct 25 02:45 +07
+"ClearPushBackTests.ClearAndPushBack" time elapsed: 00:00:00
+----------------------------------------------------------
+
+9/15 Testing: BitwiseOpsTests.AndOrXorAndExceptions
+9/15 Test: BitwiseOpsTests.AndOrXorAndExceptions
+Command: "/home/kozub/codic2dot0/all tasks/h/Lab_1_arr/build/tests/test_bitarray" "--gtest_filter=BitwiseOpsTests.AndOrXorAndExceptions" "--gtest_also_run_disabled_tests"
+Directory: /home/kozub/codic2dot0/all tasks/h/Lab_1_arr/build/tests
+"BitwiseOpsTests.AndOrXorAndExceptions" start time: Oct 25 02:45 +07
+Output:
+----------------------------------------------------------
+Note: Google Test filter = BitwiseOpsTests.AndOrXorAndExceptions
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BitwiseOpsTests
+[ RUN      ] BitwiseOpsTests.AndOrXorAndExceptions
+[       OK ] BitwiseOpsTests.AndOrXorAndExceptions (0 ms)
+[----------] 1 test from BitwiseOpsTests (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"BitwiseOpsTests.AndOrXorAndExceptions" end time: Oct 25 02:45 +07
+"BitwiseOpsTests.AndOrXorAndExceptions" time elapsed: 00:00:00
+----------------------------------------------------------
+
+10/15 Testing: ShiftTests.LeftAndRightShiftBehaviors
+10/15 Test: ShiftTests.LeftAndRightShiftBehaviors
+Command: "/home/kozub/codic2dot0/all tasks/h/Lab_1_arr/build/tests/test_bitarray" "--gtest_filter=ShiftTests.LeftAndRightShiftBehaviors" "--gtest_also_run_disabled_tests"
+Directory: /home/kozub/codic2dot0/all tasks/h/Lab_1_arr/build/tests
+"ShiftTests.LeftAndRightShiftBehaviors" start time: Oct 25 02:45 +07
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ShiftTests.LeftAndRightShiftBehaviors
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ShiftTests
+[ RUN      ] ShiftTests.LeftAndRightShiftBehaviors
+[       OK ] ShiftTests.LeftAndRightShiftBehaviors (0 ms)
+[----------] 1 test from ShiftTests (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ShiftTests.LeftAndRightShiftBehaviors" end time: Oct 25 02:45 +07
+"ShiftTests.LeftAndRightShiftBehaviors" time elapsed: 00:00:00
+----------------------------------------------------------
+
+11/15 Testing: SetResetAnyNoneComplementCountTests.MiscFeatures
+11/15 Test: SetResetAnyNoneComplementCountTests.MiscFeatures
+Command: "/home/kozub/codic2dot0/all tasks/h/Lab_1_arr/build/tests/test_bitarray" "--gtest_filter=SetResetAnyNoneComplementCountTests.MiscFeatures" "--gtest_also_run_disabled_tests"
+Directory: /home/kozub/codic2dot0/all tasks/h/Lab_1_arr/build/tests
+"SetResetAnyNoneComplementCountTests.MiscFeatures" start time: Oct 25 02:45 +07
+Output:
+----------------------------------------------------------
+Note: Google Test filter = SetResetAnyNoneComplementCountTests.MiscFeatures
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SetResetAnyNoneComplementCountTests
+[ RUN      ] SetResetAnyNoneComplementCountTests.MiscFeatures
+[       OK ] SetResetAnyNoneComplementCountTests.MiscFeatures (0 ms)
+[----------] 1 test from SetResetAnyNoneComplementCountTests (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"SetResetAnyNoneComplementCountTests.MiscFeatures" end time: Oct 25 02:45 +07
+"SetResetAnyNoneComplementCountTests.MiscFeatures" time elapsed: 00:00:00
+----------------------------------------------------------
+
+12/15 Testing: CountEdgeCases.CountAcrossMultipleLongs
+12/15 Test: CountEdgeCases.CountAcrossMultipleLongs
+Command: "/home/kozub/codic2dot0/all tasks/h/Lab_1_arr/build/tests/test_bitarray" "--gtest_filter=CountEdgeCases.CountAcrossMultipleLongs" "--gtest_also_run_disabled_tests"
+Directory: /home/kozub/codic2dot0/all tasks/h/Lab_1_arr/build/tests
+"CountEdgeCases.CountAcrossMultipleLongs" start time: Oct 25 02:45 +07
+Output:
+----------------------------------------------------------
+Note: Google Test filter = CountEdgeCases.CountAcrossMultipleLongs
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from CountEdgeCases
+[ RUN      ] CountEdgeCases.CountAcrossMultipleLongs
+[       OK ] CountEdgeCases.CountAcrossMultipleLongs (0 ms)
+[----------] 1 test from CountEdgeCases (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"CountEdgeCases.CountAcrossMultipleLongs" end time: Oct 25 02:45 +07
+"CountEdgeCases.CountAcrossMultipleLongs" time elapsed: 00:00:00
+----------------------------------------------------------
+
+13/15 Testing: EqualityTests.EqNeqAndSizes
+13/15 Test: EqualityTests.EqNeqAndSizes
+Command: "/home/kozub/codic2dot0/all tasks/h/Lab_1_arr/build/tests/test_bitarray" "--gtest_filter=EqualityTests.EqNeqAndSizes" "--gtest_also_run_disabled_tests"
+Directory: /home/kozub/codic2dot0/all tasks/h/Lab_1_arr/build/tests
+"EqualityTests.EqNeqAndSizes" start time: Oct 25 02:45 +07
+Output:
+----------------------------------------------------------
+Note: Google Test filter = EqualityTests.EqNeqAndSizes
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from EqualityTests
+[ RUN      ] EqualityTests.EqNeqAndSizes
+[       OK ] EqualityTests.EqNeqAndSizes (0 ms)
+[----------] 1 test from EqualityTests (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"EqualityTests.EqNeqAndSizes" end time: Oct 25 02:45 +07
+"EqualityTests.EqNeqAndSizes" time elapsed: 00:00:00
+----------------------------------------------------------
+
+14/15 Testing: IndexSizeEmptyTests.IndexSizeEmpty
+14/15 Test: IndexSizeEmptyTests.IndexSizeEmpty
+Command: "/home/kozub/codic2dot0/all tasks/h/Lab_1_arr/build/tests/test_bitarray" "--gtest_filter=IndexSizeEmptyTests.IndexSizeEmpty" "--gtest_also_run_disabled_tests"
+Directory: /home/kozub/codic2dot0/all tasks/h/Lab_1_arr/build/tests
+"IndexSizeEmptyTests.IndexSizeEmpty" start time: Oct 25 02:45 +07
+Output:
+----------------------------------------------------------
+Note: Google Test filter = IndexSizeEmptyTests.IndexSizeEmpty
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from IndexSizeEmptyTests
+[ RUN      ] IndexSizeEmptyTests.IndexSizeEmpty
+[       OK ] IndexSizeEmptyTests.IndexSizeEmpty (0 ms)
+[----------] 1 test from IndexSizeEmptyTests (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"IndexSizeEmptyTests.IndexSizeEmpty" end time: Oct 25 02:45 +07
+"IndexSizeEmptyTests.IndexSizeEmpty" time elapsed: 00:00:00
+----------------------------------------------------------
+
+15/15 Testing: ToStringKnownPattern.ToStringCheck
+15/15 Test: ToStringKnownPattern.ToStringCheck
+Command: "/home/kozub/codic2dot0/all tasks/h/Lab_1_arr/build/tests/test_bitarray" "--gtest_filter=ToStringKnownPattern.ToStringCheck" "--gtest_also_run_disabled_tests"
+Directory: /home/kozub/codic2dot0/all tasks/h/Lab_1_arr/build/tests
+"ToStringKnownPattern.ToStringCheck" start time: Oct 25 02:45 +07
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ToStringKnownPattern.ToStringCheck
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ToStringKnownPattern
+[ RUN      ] ToStringKnownPattern.ToStringCheck
+[       OK ] ToStringKnownPattern.ToStringCheck (0 ms)
+[----------] 1 test from ToStringKnownPattern (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ToStringKnownPattern.ToStringCheck" end time: Oct 25 02:45 +07
+"ToStringKnownPattern.ToStringCheck" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Oct 25 02:45 +07
